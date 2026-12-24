@@ -1,0 +1,660 @@
+[
+  {
+    "id": "HT001",
+    "name": "Sea View Resort",
+    "city": "Goa",
+    "area": "Baga",
+    "price_per_night_inr": 3200,
+    "rating": 4.4,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 1.2,
+    "room_type": "Deluxe Room"
+  },
+  {
+    "id": "HT002",
+    "name": "Goa Heritage Inn",
+    "city": "Goa",
+    "area": "Panjim",
+    "price_per_night_inr": 2400,
+    "rating": 4.1,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "AC"
+    ],
+    "distance_from_center_km": 0.8,
+    "room_type": "Standard Room"
+  },
+  {
+    "id": "HT003",
+    "name": "Calangute Beachfront",
+    "city": "Goa",
+    "area": "Calangute",
+    "price_per_night_inr": 4500,
+    "rating": 4.6,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Beach Access",
+      "Spa"
+    ],
+    "distance_from_center_km": 1.5,
+    "room_type": "Ocean View"
+  },
+  {
+    "id": "HT004",
+    "name": "Zostel Goa",
+    "city": "Goa",
+    "area": "Anjuna",
+    "price_per_night_inr": 1500,
+    "rating": 4.2,
+    "stars": 2,
+    "amenities": [
+      "Wi-Fi",
+      "Cafe",
+      "Lounge"
+    ],
+    "distance_from_center_km": 3.5,
+    "room_type": "Private Room"
+  },
+  {
+    "id": "HT005",
+    "name": "Taj Fort Aguada",
+    "city": "Goa",
+    "area": "Candolim",
+    "price_per_night_inr": 9500,
+    "rating": 4.8,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Spa",
+      "Private Beach"
+    ],
+    "distance_from_center_km": 4.0,
+    "room_type": "Luxury Villa"
+  },
+  {
+    "id": "HT006",
+    "name": "Connaught Royale",
+    "city": "Delhi",
+    "area": "Connaught Place",
+    "price_per_night_inr": 3800,
+    "rating": 4.3,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Gym"
+    ],
+    "distance_from_center_km": 0.5,
+    "room_type": "Executive Room"
+  },
+  {
+    "id": "HT007",
+    "name": "Paharganj Budget Stay",
+    "city": "Delhi",
+    "area": "Paharganj",
+    "price_per_night_inr": 1600,
+    "rating": 3.9,
+    "stars": 2,
+    "amenities": [
+      "Wi-Fi",
+      "AC"
+    ],
+    "distance_from_center_km": 1.8,
+    "room_type": "Standard Room"
+  },
+  {
+    "id": "HT008",
+    "name": "The Imperial New Delhi",
+    "city": "Delhi",
+    "area": "Janpath",
+    "price_per_night_inr": 11000,
+    "rating": 4.9,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Spa",
+      "Fine Dining"
+    ],
+    "distance_from_center_km": 1.0,
+    "room_type": "Heritage Room"
+  },
+  {
+    "id": "HT009",
+    "name": "Bloomrooms Janpath",
+    "city": "Delhi",
+    "area": "Janpath",
+    "price_per_night_inr": 2900,
+    "rating": 4.4,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Cafe"
+    ],
+    "distance_from_center_km": 0.9,
+    "room_type": "Value Room"
+  },
+  {
+    "id": "HT010",
+    "name": "Marine Drive Suites",
+    "city": "Mumbai",
+    "area": "Marine Drive",
+    "price_per_night_inr": 4800,
+    "rating": 4.5,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Sea View"
+    ],
+    "distance_from_center_km": 1.1,
+    "room_type": "Deluxe Room"
+  },
+  {
+    "id": "HT011",
+    "name": "Colaba Backpackers",
+    "city": "Mumbai",
+    "area": "Colaba",
+    "price_per_night_inr": 1900,
+    "rating": 4.0,
+    "stars": 2,
+    "amenities": [
+      "Wi-Fi",
+      "AC",
+      "Locker"
+    ],
+    "distance_from_center_km": 2.0,
+    "room_type": "Private Pod"
+  },
+  {
+    "id": "HT012",
+    "name": "Trident Nariman Point",
+    "city": "Mumbai",
+    "area": "Nariman Point",
+    "price_per_night_inr": 10500,
+    "rating": 4.8,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Spa",
+      "Gym"
+    ],
+    "distance_from_center_km": 1.5,
+    "room_type": "Premier Room"
+  },
+  {
+    "id": "HT013",
+    "name": "Bandra Boutique Hotel",
+    "city": "Mumbai",
+    "area": "Bandra West",
+    "price_per_night_inr": 3600,
+    "rating": 4.3,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Cafe"
+    ],
+    "distance_from_center_km": 6.5,
+    "room_type": "Studio Room"
+  },
+  {
+    "id": "HT014",
+    "name": "Indiranagar Urban Stay",
+    "city": "Bengaluru",
+    "area": "Indiranagar",
+    "price_per_night_inr": 3100,
+    "rating": 4.4,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Workspace"
+    ],
+    "distance_from_center_km": 3.2,
+    "room_type": "Deluxe Room"
+  },
+  {
+    "id": "HT015",
+    "name": "MG Road Grand",
+    "city": "Bengaluru",
+    "area": "MG Road",
+    "price_per_night_inr": 4600,
+    "rating": 4.5,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Gym",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 0.6,
+    "room_type": "Executive Room"
+  },
+  {
+    "id": "HT016",
+    "name": "Koramangala Cozy Inn",
+    "city": "Bengaluru",
+    "area": "Koramangala",
+    "price_per_night_inr": 2100,
+    "rating": 4.1,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "AC"
+    ],
+    "distance_from_center_km": 4.5,
+    "room_type": "Standard Room"
+  },
+  {
+    "id": "HT017",
+    "name": "The Leela Palace",
+    "city": "Bengaluru",
+    "area": "Old Airport Road",
+    "price_per_night_inr": 12000,
+    "rating": 4.9,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Spa",
+      "Fine Dining"
+    ],
+    "distance_from_center_km": 5.0,
+    "room_type": "Royal Suite"
+  },
+  {
+    "id": "HT018",
+    "name": "Banjara Hills Retreat",
+    "city": "Hyderabad",
+    "area": "Banjara Hills",
+    "price_per_night_inr": 3500,
+    "rating": 4.4,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 2.5,
+    "room_type": "Deluxe Room"
+  },
+  {
+    "id": "HT019",
+    "name": "Charminar Heritage Stay",
+    "city": "Hyderabad",
+    "area": "Old City",
+    "price_per_night_inr": 1800,
+    "rating": 4.0,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 1.0,
+    "room_type": "Standard Room"
+  },
+  {
+    "id": "HT020",
+    "name": "HITEC City Suites",
+    "city": "Hyderabad",
+    "area": "Madhapur",
+    "price_per_night_inr": 4200,
+    "rating": 4.5,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Gym",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 8.0,
+    "room_type": "Business Suite"
+  },
+  {
+    "id": "HT021",
+    "name": "Taj Falaknuma Palace",
+    "city": "Hyderabad",
+    "area": "Falaknuma",
+    "price_per_night_inr": 14000,
+    "rating": 4.9,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Spa",
+      "Heritage Tour"
+    ],
+    "distance_from_center_km": 6.0,
+    "room_type": "Palace Room"
+  },
+  {
+    "id": "HT022",
+    "name": "Pink City Haveli",
+    "city": "Jaipur",
+    "area": "MI Road",
+    "price_per_night_inr": 2700,
+    "rating": 4.4,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Rooftop"
+    ],
+    "distance_from_center_km": 0.7,
+    "room_type": "Heritage Room"
+  },
+  {
+    "id": "HT023",
+    "name": "Amer Fort View",
+    "city": "Jaipur",
+    "area": "Amer Road",
+    "price_per_night_inr": 3900,
+    "rating": 4.5,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 4.2,
+    "room_type": "Deluxe Room"
+  },
+  {
+    "id": "HT024",
+    "name": "Zostel Jaipur",
+    "city": "Jaipur",
+    "area": "Badi Choupad",
+    "price_per_night_inr": 1400,
+    "rating": 4.2,
+    "stars": 2,
+    "amenities": [
+      "Wi-Fi",
+      "Cafe"
+    ],
+    "distance_from_center_km": 0.5,
+    "room_type": "Private Room"
+  },
+  {
+    "id": "HT025",
+    "name": "Rambagh Palace",
+    "city": "Jaipur",
+    "area": "Bhawani Singh Road",
+    "price_per_night_inr": 15000,
+    "rating": 4.9,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Spa",
+      "Garden"
+    ],
+    "distance_from_center_km": 2.5,
+    "room_type": "Palace Suite"
+  },
+  {
+    "id": "HT026",
+    "name": "Fort Kochi Heritage",
+    "city": "Kochi",
+    "area": "Fort Kochi",
+    "price_per_night_inr": 3100,
+    "rating": 4.5,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "distance_from_center_km": 1.0,
+    "room_type": "Heritage Room"
+  },
+  {
+    "id": "HT027",
+    "name": "Marine Drive Harbour",
+    "city": "Kochi",
+    "area": "Ernakulam",
+    "price_per_night_inr": 2500,
+    "rating": 4.1,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "AC",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 0.8,
+    "room_type": "Standard Room"
+  },
+  {
+    "id": "HT028",
+    "name": "Brunton Boatyard",
+    "city": "Kochi",
+    "area": "Fort Kochi",
+    "price_per_night_inr": 8500,
+    "rating": 4.8,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Sea View",
+      "Spa"
+    ],
+    "distance_from_center_km": 1.2,
+    "room_type": "Sea Facing Room"
+  },
+  {
+    "id": "HT029",
+    "name": "Backwater Breeze",
+    "city": "Kochi",
+    "area": "Vypeen",
+    "price_per_night_inr": 1900,
+    "rating": 4.2,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 4.5,
+    "room_type": "Cottage"
+  },
+  {
+    "id": "HT030",
+    "name": "Park Street Residency",
+    "city": "Kolkata",
+    "area": "Park Street",
+    "price_per_night_inr": 3300,
+    "rating": 4.3,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Gym"
+    ],
+    "distance_from_center_km": 0.5,
+    "room_type": "Deluxe Room"
+  },
+  {
+    "id": "HT031",
+    "name": "Howrah Budget Inn",
+    "city": "Kolkata",
+    "area": "Esplanade",
+    "price_per_night_inr": 1700,
+    "rating": 3.9,
+    "stars": 2,
+    "amenities": [
+      "Wi-Fi",
+      "AC"
+    ],
+    "distance_from_center_km": 1.2,
+    "room_type": "Standard Room"
+  },
+  {
+    "id": "HT032",
+    "name": "The Oberoi Grand",
+    "city": "Kolkata",
+    "area": "Chowringhee",
+    "price_per_night_inr": 9800,
+    "rating": 4.8,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Spa",
+      "Fine Dining"
+    ],
+    "distance_from_center_km": 0.4,
+    "room_type": "Luxury Room"
+  },
+  {
+    "id": "HT033",
+    "name": "Salt Lake Comfort",
+    "city": "Kolkata",
+    "area": "Salt Lake",
+    "price_per_night_inr": 2600,
+    "rating": 4.2,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 6.0,
+    "room_type": "Executive Room"
+  },
+  {
+    "id": "HT034",
+    "name": "Marina Beach Residency",
+    "city": "Chennai",
+    "area": "Mylapore",
+    "price_per_night_inr": 3000,
+    "rating": 4.3,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "AC"
+    ],
+    "distance_from_center_km": 1.5,
+    "room_type": "Deluxe Room"
+  },
+  {
+    "id": "HT035",
+    "name": "T Nagar Grand",
+    "city": "Chennai",
+    "area": "T Nagar",
+    "price_per_night_inr": 2300,
+    "rating": 4.1,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 2.0,
+    "room_type": "Standard Room"
+  },
+  {
+    "id": "HT036",
+    "name": "ITC Grand Chola",
+    "city": "Chennai",
+    "area": "Guindy",
+    "price_per_night_inr": 11000,
+    "rating": 4.9,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Spa",
+      "Gym"
+    ],
+    "distance_from_center_km": 7.0,
+    "room_type": "Executive Club"
+  },
+  {
+    "id": "HT037",
+    "name": "Adyar Sea Breeze",
+    "city": "Chennai",
+    "area": "Adyar",
+    "price_per_night_inr": 3800,
+    "rating": 4.4,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 5.5,
+    "room_type": "Superior Room"
+  },
+  {
+    "id": "HT038",
+    "name": "Koregaon Park Suites",
+    "city": "Pune",
+    "area": "Koregaon Park",
+    "price_per_night_inr": 3400,
+    "rating": 4.4,
+    "stars": 4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Gym"
+    ],
+    "distance_from_center_km": 2.5,
+    "room_type": "Studio Room"
+  },
+  {
+    "id": "HT039",
+    "name": "Deccan Budget Stay",
+    "city": "Pune",
+    "area": "Deccan Gymkhana",
+    "price_per_night_inr": 1800,
+    "rating": 4.0,
+    "stars": 2,
+    "amenities": [
+      "Wi-Fi",
+      "AC"
+    ],
+    "distance_from_center_km": 1.0,
+    "room_type": "Standard Room"
+  },
+  {
+    "id": "HT040",
+    "name": "JW Marriott Pune",
+    "city": "Pune",
+    "area": "Senapati Bapat Road",
+    "price_per_night_inr": 9200,
+    "rating": 4.8,
+    "stars": 5,
+    "amenities": [
+      "Wi-Fi",
+      "Pool",
+      "Spa",
+      "Rooftop"
+    ],
+    "distance_from_center_km": 3.0,
+    "room_type": "Deluxe Room"
+  },
+  {
+    "id": "HT041",
+    "name": "Viman Nagar Inn",
+    "city": "Pune",
+    "area": "Viman Nagar",
+    "price_per_night_inr": 2600,
+    "rating": 4.2,
+    "stars": 3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "distance_from_center_km": 6.5,
+    "room_type": "Executive Room"
+  }
+]

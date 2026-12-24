@@ -1,0 +1,305 @@
+{
+  "trip_summary": {
+    "title": "Your 3-Day Trip to Goa",
+    "source": "Delhi",
+    "destination": "Goa",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-27",
+    "days": 3,
+    "travellers": 1,
+    "total_estimated_cost_inr": 12400,
+    "warnings": []
+  },
+  "flight_selected": {
+    "id": "FL003",
+    "airline": "Akasa Air",
+    "flight_number": "QP-1120",
+    "source": "Delhi",
+    "destination": "Goa",
+    "departure_time": "10:30",
+    "arrival_time": "13:10",
+    "duration_hours": 2.67,
+    "price_inr": 4500,
+    "stops": 0,
+    "baggage": "15 kg check-in",
+    "rating": 4.1,
+    "ranking_reason": "Best balance of fare (Rs. 4,500), duration (2.67h), and rating (4.1/5)."
+  },
+  "flight_alternatives": [
+    {
+      "id": "FL001",
+      "airline": "IndiGo",
+      "flight_number": "6E-2045",
+      "source": "Delhi",
+      "destination": "Goa",
+      "departure_time": "14:00",
+      "arrival_time": "16:45",
+      "duration_hours": 2.75,
+      "price_inr": 4800,
+      "stops": 0,
+      "baggage": "15 kg check-in",
+      "rating": 4.2,
+      "ranking_reason": "Best balance of fare (Rs. 4,800), duration (2.75h), and rating (4.2/5)."
+    },
+    {
+      "id": "FL002",
+      "airline": "Air India",
+      "flight_number": "AI-885",
+      "source": "Delhi",
+      "destination": "Goa",
+      "departure_time": "06:15",
+      "arrival_time": "08:55",
+      "duration_hours": 2.67,
+      "price_inr": 5400,
+      "stops": 0,
+      "baggage": "20 kg check-in",
+      "rating": 4.3,
+      "ranking_reason": "Best balance of fare (Rs. 5,400), duration (2.67h), and rating (4.3/5)."
+    }
+  ],
+  "hotel_recommended": {
+    "id": "HT004",
+    "name": "Zostel Goa",
+    "city": "Goa",
+    "area": "Anjuna",
+    "price_per_night_inr": 1500,
+    "rating": 4.2,
+    "stars": 2,
+    "amenities": [
+      "Wi-Fi",
+      "Cafe",
+      "Lounge"
+    ],
+    "distance_from_center_km": 3.5,
+    "room_type": "Private Room",
+    "ranking_reason": "Best value combining 4.2/5 rating, 2-star comfort, and Rs. 1,500/night."
+  },
+  "hotel_alternatives": [
+    {
+      "id": "HT002",
+      "name": "Goa Heritage Inn",
+      "city": "Goa",
+      "area": "Panjim",
+      "price_per_night_inr": 2400,
+      "rating": 4.1,
+      "stars": 3,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "AC"
+      ],
+      "distance_from_center_km": 0.8,
+      "room_type": "Standard Room",
+      "ranking_reason": "Best value combining 4.1/5 rating, 3-star comfort, and Rs. 2,400/night."
+    },
+    {
+      "id": "HT001",
+      "name": "Sea View Resort",
+      "city": "Goa",
+      "area": "Baga",
+      "price_per_night_inr": 3200,
+      "rating": 4.4,
+      "stars": 4,
+      "amenities": [
+        "Wi-Fi",
+        "Pool",
+        "Breakfast"
+      ],
+      "distance_from_center_km": 1.2,
+      "room_type": "Deluxe Room",
+      "ranking_reason": "Best value combining 4.4/5 rating, 4-star comfort, and Rs. 3,200/night."
+    }
+  ],
+  "weather": [
+    {
+      "date": "2026-12-25",
+      "condition": "Cloudy",
+      "temp_max_c": 15.1,
+      "temp_min_c": 6.8,
+      "rain_probability_pct": 0,
+      "wind_speed_kmh": 9.0,
+      "tip": "Pleasant conditions for outdoor sightseeing, beaches, and walking tours.",
+      "source": "Open-Meteo live forecast"
+    },
+    {
+      "date": "2026-12-26",
+      "condition": "Mostly Sunny",
+      "temp_max_c": 15.1,
+      "temp_min_c": 8.1,
+      "rain_probability_pct": 0,
+      "wind_speed_kmh": 11.0,
+      "tip": "Pleasant conditions for outdoor sightseeing, beaches, and walking tours.",
+      "source": "Open-Meteo live forecast"
+    },
+    {
+      "date": "2026-12-27",
+      "condition": "Light Rain",
+      "temp_max_c": 13.2,
+      "temp_min_c": 8.8,
+      "rain_probability_pct": 30,
+      "wind_speed_kmh": 14.8,
+      "tip": "Carry an umbrella or raincoat; prefer indoor museums, cafes, or heritage halls.",
+      "source": "Open-Meteo live forecast"
+    }
+  ],
+  "day_wise_itinerary": [
+    {
+      "day": 1,
+      "date": "2026-12-25",
+      "weather_summary": "Cloudy (6.8\u00b0C - 15.1\u00b0C, Rain: 0%)",
+      "places": [
+        {
+          "name": "Dudhsagar Falls",
+          "category": "Nature",
+          "time_of_day": "Morning",
+          "rating": 4.6,
+          "entry_fee_inr": 500,
+          "duration_hours": 4.0,
+          "description": "Four-tiered waterfall on the Mandovi River surrounded by lush forest."
+        },
+        {
+          "name": "Water Sports at Calangute",
+          "category": "Adventure",
+          "time_of_day": "Afternoon",
+          "rating": 4.4,
+          "entry_fee_inr": 800,
+          "duration_hours": 2.5,
+          "description": "Parasailing, jet skiing, and banana boat rides along Calangute Beach."
+        },
+        {
+          "name": "Baga Beach",
+          "category": "Beach",
+          "time_of_day": "Evening",
+          "rating": 4.5,
+          "entry_fee_inr": 0,
+          "duration_hours": 2.5,
+          "description": "Popular beach known for water sports, shacks, and lively nightlife."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-12-26",
+      "weather_summary": "Mostly Sunny (8.1\u00b0C - 15.1\u00b0C, Rain: 0%)",
+      "places": [
+        {
+          "name": "Basilica of Bom Jesus",
+          "category": "Heritage",
+          "time_of_day": "Morning",
+          "rating": 4.7,
+          "entry_fee_inr": 0,
+          "duration_hours": 1.5,
+          "description": "UNESCO World Heritage church housing the mortal remains of St. Francis Xavier."
+        },
+        {
+          "name": "Old Goa Heritage Walk",
+          "category": "Heritage",
+          "time_of_day": "Morning",
+          "rating": 4.6,
+          "entry_fee_inr": 0,
+          "duration_hours": 2.0,
+          "description": "Guided walk through Portuguese-era cathedrals, convents, and museums."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-12-27",
+      "weather_summary": "Light Rain (8.8\u00b0C - 13.2\u00b0C, Rain: 30%)",
+      "places": [
+        {
+          "name": "Chapora Fort",
+          "category": "Heritage",
+          "time_of_day": "Evening",
+          "rating": 4.5,
+          "entry_fee_inr": 0,
+          "duration_hours": 1.5,
+          "description": "Hilltop fort offering panoramic sunset views over Vagator Beach."
+        },
+        {
+          "name": "Candolim Market",
+          "category": "Shopping",
+          "time_of_day": "Evening",
+          "rating": 4.2,
+          "entry_fee_inr": 0,
+          "duration_hours": 1.5,
+          "description": "Bustling street market for souvenirs, beachwear, and local spices."
+        }
+      ]
+    }
+  ],
+  "budget_breakdown": {
+    "flights_inr": 4500,
+    "hotel_inr": 3000,
+    "food_and_local_travel_inr": 3600,
+    "activities_inr": 1300,
+    "total_inr": 12400,
+    "nights": 2,
+    "days": 3,
+    "travellers": 1,
+    "food_travel_per_person_per_day_inr": 1200,
+    "user_budget_inr": 20000,
+    "budget_status": "under",
+    "difference_inr": 7600,
+    "cost_saving_suggestion": "",
+    "assumptions": "Hotel calculated for 2 night(s) = max(days - 1, 1); food & local travel at Rs. 1,200 per person per day."
+  },
+  "why_we_selected_this": [
+    "Flight: Selected Akasa Air QP-1120 (Rs. 4,500) - Best balance of fare (Rs. 4,500), duration (2.67h), and rating (4.1/5).",
+    "Hotel: Selected Zostel Goa in Anjuna (Rs. 1,500/night) - Best value combining 4.2/5 rating, 2-star comfort, and Rs. 1,500/night.",
+    "Places: Curated 7 unique attractions in Goa prioritising your interests (Beach, Heritage) and grouping outdoor spots on clearer days."
+  ],
+  "mode": "Demo Planner Mode (no API key - same tools, rule-based orchestration)",
+  "tool_trace": [
+    {
+      "tool": "search_flights",
+      "inputs": {
+        "source": "Delhi",
+        "destination": "Goa",
+        "preference": "best_value"
+      },
+      "summary": "Found 4 flights; top pick Akasa Air QP-1120 at Rs. 4,500."
+    },
+    {
+      "tool": "recommend_hotels",
+      "inputs": {
+        "city": "Goa",
+        "max_price_per_night": 6000,
+        "min_rating": 4.0,
+        "preference": "best_value"
+      },
+      "summary": "Top hotel: Zostel Goa at Rs. 1,500/night."
+    },
+    {
+      "tool": "discover_places",
+      "inputs": {
+        "city": "Goa",
+        "interests": [
+          "beach",
+          "heritage"
+        ],
+        "days": 3
+      },
+      "summary": "Selected 7 unique places in Goa."
+    },
+    {
+      "tool": "get_weather",
+      "inputs": {
+        "city": "Goa",
+        "start_date": "2026-12-25",
+        "days": 3
+      },
+      "summary": "Retrieved 3 day(s) of weather (Open-Meteo live forecast)."
+    },
+    {
+      "tool": "estimate_budget",
+      "inputs": {
+        "flight_price_inr": 4500,
+        "hotel_price_per_night_inr": 1500,
+        "days": 3,
+        "travellers": 1
+      },
+      "summary": "Estimated total: Rs. 12,400."
+    }
+  ]
+}
