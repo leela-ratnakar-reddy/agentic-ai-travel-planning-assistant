@@ -31,10 +31,12 @@ Travel agencies, hotel booking platforms, airline aggregators, and tourism porta
 The Streamlit UI (`app.py`) collects user preferences and invokes `run_travel_agent` (`src/agent.py`). If an LLM API key is present (`GEMINI_API_KEY`, `GROQ_API_KEY`, or `OPENAI_API_KEY`), the LangChain tool-calling agent executes the five tools (`src/tools.py`). If no key is available or an error occurs, `build_itinerary` (`src/planner.py`) runs the same five tools deterministically.
 
 ## 7. Dataset Description
-A generated sample dataset in `data/` covers 10 Indian cities (Delhi, Mumbai, Hyderabad, Bengaluru, Chennai, Goa, Jaipur, Kochi, Kolkata, Pune) with:
-- `flights.json`: 63 flight records
-- `hotels.json`: 41 hotel records
-- `places.json`: 61 attraction records
+An expanded sample JSON dataset in `data/` (generated deterministically via `scripts/generate_sample_data.py` with seed `42` and indicative INR prices) covers 16 Indian cities (Delhi, Mumbai, Hyderabad, Bengaluru, Chennai, Goa, Jaipur, Kochi, Kolkata, Pune, Ahmedabad, Lucknow, Indore, Varanasi, Udaipur, Thiruvananthapuram) with:
+- `flights.json`: 504 flight records (all 240 directed city pairs covered)
+- `hotels.json`: 144 hotel records (9 per city across budget, mid-range, and premium tiers)
+- `places.json`: 240 attraction records (15 per city)
+
+> **Note**: Flights, hotels, and places are sample datasets with indicative prices. Live weather is fetched from the Open-Meteo API; live flight/hotel booking APIs are future scope.
 
 ## 8. LangChain Tools
 1. `search_flights`: Filters by route and ranks by `cheapest`, `fastest`, or `best_value`.

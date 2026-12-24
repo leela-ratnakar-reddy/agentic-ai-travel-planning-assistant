@@ -48,12 +48,12 @@ flowchart LR
 3. **No-API-Key Fallback**: If `GEMINI_API_KEY`, `GROQ_API_KEY`, and `OPENAI_API_KEY` are absent (or if an LLM call fails), the system automatically switches to **Demo Planner Mode**, executing the exact same five tools deterministically.
 
 ## Dataset Description
-- **Source**: Generated sample dataset created for this project with indicative INR prices.
+- **Source**: Expanded sample JSON dataset generated deterministically via `scripts/generate_sample_data.py` (fixed seed `42`) with indicative INR prices. **Weather is the only live API** (Open-Meteo); flights, hotels, and places are static sample data, and live booking APIs are future scope.
 - **Files**:
-  - `data/flights.json` (63 flights)
-  - `data/hotels.json` (41 hotels)
-  - `data/places.json` (61 places)
-- **Cities Covered**: Delhi, Mumbai, Hyderabad, Bengaluru, Chennai, Goa, Jaipur, Kochi, Kolkata, and Pune.
+  - `data/flights.json` (504 flights covering all 240 directed routes)
+  - `data/hotels.json` (144 hotels, 9 per city across budget, mid-range, and premium bands)
+  - `data/places.json` (240 places, 15 attractions per city)
+- **Cities Covered (16)**: Delhi, Mumbai, Hyderabad, Bengaluru, Chennai, Goa, Jaipur, Kochi, Kolkata, Pune, Ahmedabad, Lucknow, Indore, Varanasi, Udaipur, and Thiruvananthapuram.
 
 ## Setup Instructions
 ```bash

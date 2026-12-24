@@ -24,6 +24,12 @@ CITY_COORDS: dict[str, tuple[float, float]] = {
     "Kochi": (9.9312, 76.2673),
     "Kolkata": (22.5726, 88.3639),
     "Pune": (18.5204, 73.8567),
+    "Ahmedabad": (23.0225, 72.5714),
+    "Lucknow": (26.8467, 80.9462),
+    "Indore": (22.7196, 75.8577),
+    "Varanasi": (25.3176, 82.9739),
+    "Udaipur": (24.5854, 73.7125),
+    "Thiruvananthapuram": (8.5241, 76.9366),
 }
 
 WMO_CODE_MAP: dict[int, str] = {

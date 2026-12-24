@@ -7,107 +7,108 @@
     "end_date": "2026-12-27",
     "days": 3,
     "travellers": 1,
-    "total_estimated_cost_inr": 12400,
+    "total_estimated_cost_inr": 14500,
     "warnings": []
   },
   "flight_selected": {
-    "id": "FL003",
+    "id": "FL013",
     "airline": "Akasa Air",
-    "flight_number": "QP-1120",
+    "flight_number": "QP-7732",
     "source": "Delhi",
     "destination": "Goa",
-    "departure_time": "10:30",
-    "arrival_time": "13:10",
-    "duration_hours": 2.67,
-    "price_inr": 4500,
+    "departure_time": "15:00",
+    "arrival_time": "17:31",
+    "duration_hours": 2.52,
+    "price_inr": 6700,
     "stops": 0,
     "baggage": "15 kg check-in",
-    "rating": 4.1,
-    "ranking_reason": "Best balance of fare (Rs. 4,500), duration (2.67h), and rating (4.1/5)."
+    "rating": 4.2,
+    "ranking_reason": "Best balance of fare (Rs. 6,700), duration (2.52h), and rating (4.2/5)."
   },
   "flight_alternatives": [
     {
-      "id": "FL001",
+      "id": "FL011",
       "airline": "IndiGo",
-      "flight_number": "6E-2045",
+      "flight_number": "6E-4108",
       "source": "Delhi",
       "destination": "Goa",
-      "departure_time": "14:00",
-      "arrival_time": "16:45",
-      "duration_hours": 2.75,
-      "price_inr": 4800,
+      "departure_time": "09:00",
+      "arrival_time": "11:26",
+      "duration_hours": 2.44,
+      "price_inr": 7850,
       "stops": 0,
       "baggage": "15 kg check-in",
-      "rating": 4.2,
-      "ranking_reason": "Best balance of fare (Rs. 4,800), duration (2.75h), and rating (4.2/5)."
+      "rating": 4.4,
+      "ranking_reason": "Best balance of fare (Rs. 7,850), duration (2.44h), and rating (4.4/5)."
     },
     {
-      "id": "FL002",
+      "id": "FL012",
       "airline": "Air India",
-      "flight_number": "AI-885",
+      "flight_number": "AI-432",
       "source": "Delhi",
       "destination": "Goa",
-      "departure_time": "06:15",
-      "arrival_time": "08:55",
-      "duration_hours": 2.67,
-      "price_inr": 5400,
-      "stops": 0,
-      "baggage": "20 kg check-in",
+      "departure_time": "06:00",
+      "arrival_time": "10:11",
+      "duration_hours": 4.18,
+      "price_inr": 5899,
+      "stops": 1,
+      "baggage": "7 kg cabin only",
       "rating": 4.3,
-      "ranking_reason": "Best balance of fare (Rs. 5,400), duration (2.67h), and rating (4.3/5)."
+      "ranking_reason": "Best balance of fare (Rs. 5,899), duration (4.18h), and rating (4.3/5)."
     }
   ],
   "hotel_recommended": {
-    "id": "HT004",
-    "name": "Zostel Goa",
+    "id": "HT047",
+    "name": "Candolim City Budget Inn",
     "city": "Goa",
-    "area": "Anjuna",
-    "price_per_night_inr": 1500,
-    "rating": 4.2,
+    "area": "Candolim",
+    "price_per_night_inr": 1850,
+    "rating": 4.0,
     "stars": 2,
     "amenities": [
       "Wi-Fi",
-      "Cafe",
-      "Lounge"
+      "AC",
+      "Parking"
     ],
-    "distance_from_center_km": 3.5,
-    "room_type": "Private Room",
-    "ranking_reason": "Best value combining 4.2/5 rating, 2-star comfort, and Rs. 1,500/night."
+    "distance_from_center_km": 1.7,
+    "room_type": "Standard Room",
+    "ranking_reason": "Best value combining 4.0/5 rating, 2-star comfort, and Rs. 1,850/night."
   },
   "hotel_alternatives": [
     {
-      "id": "HT002",
-      "name": "Goa Heritage Inn",
-      "city": "Goa",
-      "area": "Panjim",
-      "price_per_night_inr": 2400,
-      "rating": 4.1,
-      "stars": 3,
-      "amenities": [
-        "Wi-Fi",
-        "Breakfast",
-        "AC"
-      ],
-      "distance_from_center_km": 0.8,
-      "room_type": "Standard Room",
-      "ranking_reason": "Best value combining 4.1/5 rating, 3-star comfort, and Rs. 2,400/night."
-    },
-    {
-      "id": "HT001",
-      "name": "Sea View Resort",
+      "id": "HT051",
+      "name": "Baga Central Park Hotel",
       "city": "Goa",
       "area": "Baga",
-      "price_per_night_inr": 3200,
-      "rating": 4.4,
+      "price_per_night_inr": 4200,
+      "rating": 4.5,
       "stars": 4,
       "amenities": [
         "Wi-Fi",
         "Pool",
-        "Breakfast"
+        "Breakfast",
+        "Gym"
       ],
-      "distance_from_center_km": 1.2,
+      "distance_from_center_km": 0.9,
+      "room_type": "Executive Room",
+      "ranking_reason": "Best value combining 4.5/5 rating, 4-star comfort, and Rs. 4,200/night."
+    },
+    {
+      "id": "HT050",
+      "name": "Panjim Urban Boutique Stay",
+      "city": "Goa",
+      "area": "Panjim",
+      "price_per_night_inr": 3550,
+      "rating": 4.4,
+      "stars": 4,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Gym"
+      ],
+      "distance_from_center_km": 4.9,
       "room_type": "Deluxe Room",
-      "ranking_reason": "Best value combining 4.4/5 rating, 4-star comfort, and Rs. 3,200/night."
+      "ranking_reason": "Best value combining 4.4/5 rating, 4-star comfort, and Rs. 3,550/night."
     }
   ],
   "weather": [
@@ -117,7 +118,7 @@
       "temp_max_c": 15.1,
       "temp_min_c": 6.8,
       "rain_probability_pct": 0,
-      "wind_speed_kmh": 9.0,
+      "wind_speed_kmh": 9.5,
       "tip": "Pleasant conditions for outdoor sightseeing, beaches, and walking tours.",
       "source": "Open-Meteo live forecast"
     },
@@ -149,22 +150,13 @@
       "weather_summary": "Cloudy (6.8\u00b0C - 15.1\u00b0C, Rain: 0%)",
       "places": [
         {
-          "name": "Dudhsagar Falls",
-          "category": "Nature",
-          "time_of_day": "Morning",
-          "rating": 4.6,
-          "entry_fee_inr": 500,
-          "duration_hours": 4.0,
-          "description": "Four-tiered waterfall on the Mandovi River surrounded by lush forest."
-        },
-        {
-          "name": "Water Sports at Calangute",
-          "category": "Adventure",
-          "time_of_day": "Afternoon",
-          "rating": 4.4,
-          "entry_fee_inr": 800,
-          "duration_hours": 2.5,
-          "description": "Parasailing, jet skiing, and banana boat rides along Calangute Beach."
+          "name": "Palolem Beach",
+          "category": "Beach",
+          "time_of_day": "Evening",
+          "rating": 4.8,
+          "entry_fee_inr": 0,
+          "duration_hours": 3.0,
+          "description": "Crescent-shaped South Goa bay framed by palm trees."
         },
         {
           "name": "Baga Beach",
@@ -173,7 +165,16 @@
           "rating": 4.5,
           "entry_fee_inr": 0,
           "duration_hours": 2.5,
-          "description": "Popular beach known for water sports, shacks, and lively nightlife."
+          "description": "Popular North Goa beach known for water sports and shacks."
+        },
+        {
+          "name": "Anjuna Beach",
+          "category": "Beach",
+          "time_of_day": "Evening",
+          "rating": 4.5,
+          "entry_fee_inr": 0,
+          "duration_hours": 2.0,
+          "description": "Rocky cove famous for sunset views and bohemian vibe."
         }
       ]
     },
@@ -183,22 +184,31 @@
       "weather_summary": "Mostly Sunny (8.1\u00b0C - 15.1\u00b0C, Rain: 0%)",
       "places": [
         {
+          "name": "Dudhsagar Falls",
+          "category": "Nature",
+          "time_of_day": "Morning",
+          "rating": 4.7,
+          "entry_fee_inr": 500,
+          "duration_hours": 4.0,
+          "description": "Four-tiered waterfall on the Mandovi River inside Mollem forest."
+        },
+        {
           "name": "Basilica of Bom Jesus",
           "category": "Heritage",
           "time_of_day": "Morning",
           "rating": 4.7,
           "entry_fee_inr": 0,
           "duration_hours": 1.5,
-          "description": "UNESCO World Heritage church housing the mortal remains of St. Francis Xavier."
+          "description": "UNESCO World Heritage church housing St. Francis Xavier's relics."
         },
         {
-          "name": "Old Goa Heritage Walk",
-          "category": "Heritage",
-          "time_of_day": "Morning",
-          "rating": 4.6,
+          "name": "Calangute Beach",
+          "category": "Beach",
+          "time_of_day": "Evening",
+          "rating": 4.4,
           "entry_fee_inr": 0,
           "duration_hours": 2.0,
-          "description": "Guided walk through Portuguese-era cathedrals, convents, and museums."
+          "description": "Expansive golden beach with lively seaside cafes."
         }
       ]
     },
@@ -208,46 +218,55 @@
       "weather_summary": "Light Rain (8.8\u00b0C - 13.2\u00b0C, Rain: 30%)",
       "places": [
         {
+          "name": "Old Goa Heritage Walk",
+          "category": "Heritage",
+          "time_of_day": "Morning",
+          "rating": 4.6,
+          "entry_fee_inr": 0,
+          "duration_hours": 2.0,
+          "description": "Guided walk through Portuguese cathedrals and convents."
+        },
+        {
+          "name": "Fort Aguada",
+          "category": "Heritage",
+          "time_of_day": "Evening",
+          "rating": 4.5,
+          "entry_fee_inr": 0,
+          "duration_hours": 1.5,
+          "description": "17th-century Portuguese sea fort with a historic lighthouse."
+        },
+        {
           "name": "Chapora Fort",
           "category": "Heritage",
           "time_of_day": "Evening",
           "rating": 4.5,
           "entry_fee_inr": 0,
           "duration_hours": 1.5,
-          "description": "Hilltop fort offering panoramic sunset views over Vagator Beach."
-        },
-        {
-          "name": "Candolim Market",
-          "category": "Shopping",
-          "time_of_day": "Evening",
-          "rating": 4.2,
-          "entry_fee_inr": 0,
-          "duration_hours": 1.5,
-          "description": "Bustling street market for souvenirs, beachwear, and local spices."
+          "description": "Hilltop fort offering panoramic views over Vagator Beach."
         }
       ]
     }
   ],
   "budget_breakdown": {
-    "flights_inr": 4500,
-    "hotel_inr": 3000,
+    "flights_inr": 6700,
+    "hotel_inr": 3700,
     "food_and_local_travel_inr": 3600,
-    "activities_inr": 1300,
-    "total_inr": 12400,
+    "activities_inr": 500,
+    "total_inr": 14500,
     "nights": 2,
     "days": 3,
     "travellers": 1,
     "food_travel_per_person_per_day_inr": 1200,
     "user_budget_inr": 20000,
     "budget_status": "under",
-    "difference_inr": 7600,
+    "difference_inr": 5500,
     "cost_saving_suggestion": "",
     "assumptions": "Hotel calculated for 2 night(s) = max(days - 1, 1); food & local travel at Rs. 1,200 per person per day."
   },
   "why_we_selected_this": [
-    "Flight: Selected Akasa Air QP-1120 (Rs. 4,500) - Best balance of fare (Rs. 4,500), duration (2.67h), and rating (4.1/5).",
-    "Hotel: Selected Zostel Goa in Anjuna (Rs. 1,500/night) - Best value combining 4.2/5 rating, 2-star comfort, and Rs. 1,500/night.",
-    "Places: Curated 7 unique attractions in Goa prioritising your interests (Beach, Heritage) and grouping outdoor spots on clearer days."
+    "Flight: Selected Akasa Air QP-7732 (Rs. 6,700) - Best balance of fare (Rs. 6,700), duration (2.52h), and rating (4.2/5).",
+    "Hotel: Selected Candolim City Budget Inn in Candolim (Rs. 1,850/night) - Best value combining 4.0/5 rating, 2-star comfort, and Rs. 1,850/night.",
+    "Places: Curated 9 unique attractions in Goa prioritising your interests (Beach, Heritage) and grouping outdoor spots on clearer days."
   ],
   "mode": "Demo Planner Mode (no API key - same tools, rule-based orchestration)",
   "tool_trace": [
@@ -258,7 +277,7 @@
         "destination": "Goa",
         "preference": "best_value"
       },
-      "summary": "Found 4 flights; top pick Akasa Air QP-1120 at Rs. 4,500."
+      "summary": "Found 3 flights; top pick Akasa Air QP-7732 at Rs. 6,700."
     },
     {
       "tool": "recommend_hotels",
@@ -268,7 +287,7 @@
         "min_rating": 4.0,
         "preference": "best_value"
       },
-      "summary": "Top hotel: Zostel Goa at Rs. 1,500/night."
+      "summary": "Top hotel: Candolim City Budget Inn at Rs. 1,850/night."
     },
     {
       "tool": "discover_places",
@@ -280,7 +299,7 @@
         ],
         "days": 3
       },
-      "summary": "Selected 7 unique places in Goa."
+      "summary": "Selected 9 unique places in Goa."
     },
     {
       "tool": "get_weather",
@@ -294,12 +313,12 @@
     {
       "tool": "estimate_budget",
       "inputs": {
-        "flight_price_inr": 4500,
-        "hotel_price_per_night_inr": 1500,
+        "flight_price_inr": 6700,
+        "hotel_price_per_night_inr": 1850,
         "days": 3,
         "travellers": 1
       },
-      "summary": "Estimated total: Rs. 12,400."
+      "summary": "Estimated total: Rs. 14,500."
     }
   ]
 }
